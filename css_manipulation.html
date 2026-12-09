@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery CSS Manipulation</title>
+
+    <style>
+        .highlight {
+            color: white;
+            background-color: blue;
+            padding: 10px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h2 id="demo">Welcome to jQuery</h2>
+
+    <button id="css">Change CSS</button>
+    <button id="add">Add Class</button>
+    <button id="remove">Remove Class</button>
+    <button id="toggle">Toggle Class</button>
+    <button id="check">Check Class</button>
+
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+
+    <script>
+
+        $(document).ready(function() {
+
+            // Change CSS
+            $("#css").click(function() {
+
+                $("#demo").css({
+                    "color": "red",
+                    "font-size": "30px"
+                });
+
+            });
+
+            // Add class
+            $("#add").click(function() {
+
+                $("#demo").addClass("highlight");
+
+            });
+
+            // Remove class
+            $("#remove").click(function() {
+
+                $("#demo").removeClass("highlight");
+
+            });
+
+            // Toggle class
+            $("#toggle").click(function() {
+
+                $("#demo").toggleClass("highlight");
+
+            });
+
+            // Check class
+            $("#check").click(function() {
+
+                if ($("#demo").hasClass("highlight")) {
+                    alert("Class exists");
+                }
+                else {
+                    alert("Class does not exist");
+                }
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>

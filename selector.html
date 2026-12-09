@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Selectors</title>
+    <!-- jQuery selectors are used to find and select HTML elements based on their ID, class, tag name, attributes, and other conditions. -->
+    <!-- # is used to select an ID. -->
+    <!-- . is used to select a class. -->
+    <!-- Tag name is used to select elements by their HTML tag. -->
+</head>
+<body>
+
+    <h2 id="title">Welcome to jQuery</h2>
+
+    <p class="para">This is paragraph 1</p>
+    <p class="para">This is paragraph 2</p>
+    <p class="para">This is paragraph 3</p>
+
+    <button id="btn">Click Me</button>
+
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+
+    <script>
+        $(document).ready(function() {
+
+            $("#btn").click(function() {
+
+                $("#title").hide();
+
+                $(".para").css("color", "blue");
+
+            });
+
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Effects</title>
+    <!-- jQuery Effects are methods used to create animations and visual transitions on HTML elements, such as hiding, showing, fading, and sliding. -->
+</head>
+<body>
+
+    <h2>jQuery Effects Example</h2>
+
+    <p id="demo">Welcome to jQuery Effects!</p>
+
+    <button id="hide">Hide</button>
+    <button id="show">Show</button>
+    <button id="toggle">Toggle</button>
+    <button id="fade">Fade Toggle</button>
+    <button id="slide">Slide Toggle</button>
+
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+
+    <script>
+        $(document).ready(function() {
+
+            $("#hide").click(function() {
+                $("#demo").hide(1000);
+            });
+
+            $("#show").click(function() {
+                $("#demo").show(1000);
+            });
+
+            $("#toggle").click(function() {
+                $("#demo").toggle(1000);
+            });
+
+            $("#fade").click(function() {
+                $("#demo").fadeToggle(1000);
+            });
+
+            $("#slide").click(function() {
+                $("#demo").slideToggle(1000);
+            });
+
+        });
+    </script>
+
+</body>
+</html>

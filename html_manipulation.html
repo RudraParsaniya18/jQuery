@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery HTML Manipulation</title>
+    <!-- jQuery HTML Manipulation provides methods to get, set, add, and remove HTML content and elements dynamically. -->
+</head>
+<body>
+
+    <h2 id="heading">Welcome</h2>
+
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <button id="change">Change Text</button>
+    <button id="add">Add Item</button>
+    <button id="remove">Remove List</button>
+
+    <p id="demo">Hello User</p>
+
+    <ul id="list">
+        <li>Apple</li>
+        <li>Banana</li>
+    </ul>
+
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+
+    <script>
+
+        $(document).ready(function() {
+
+            // Get and set text
+            $("#change").click(function() {
+
+                let name = $("#name").val();
+
+                $("#heading").text("Welcome " + name);
+
+            });
+
+            // Add new item
+            $("#add").click(function() {
+
+                $("#list").append("<li>Orange</li>");
+
+            });
+
+            // Remove list
+            $("#remove").click(function() {
+
+                $("#list").empty();
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>

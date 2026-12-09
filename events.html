@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Events</title>
+    <!-- jQuery Events are actions or interactions that occur on HTML elements, which we can handle using jQuery event methods. -->
+
+
+</head>
+<body>
+
+    <h2 id="heading">Welcome to jQuery</h2>
+
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <br><br>
+
+    <button id="btn">Click Me</button>
+
+    <p id="demo">This is a paragraph</p>
+
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+
+    <script>
+        $(document).ready(function() {
+
+            // Click event
+            $("#btn").click(function() {
+                $("#heading").text("Button Clicked!");
+            });
+
+            // Mouse enter event
+            $("#demo").mouseenter(function() {
+                $(this).css("color", "red");
+            });
+
+            // Mouse leave event
+            $("#demo").mouseleave(function() {
+                $(this).css("color", "black");
+            });
+
+            // Keyup event
+            $("#name").keyup(function() {
+
+                let value = $(this).val();
+
+                $("#demo").text(value);
+
+            });
+
+        });
+    </script>
+
+</body>
+</html>
+
