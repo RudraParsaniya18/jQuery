@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery DOM Traversing</title>
+</head>
+<body>
+
+    <div id="parent">
+
+        <h2>Fruits List</h2>
+
+        <p id="apple">Apple</p>
+        <p id="banana">Banana</p>
+        <p id="orange">Orange</p>
+
+    </div>
+
+    <button id="parentBtn">Parent</button>
+    <button id="childrenBtn">Children</button>
+    <button id="findBtn">Find</button>
+    <button id="siblingsBtn">Siblings</button>
+    <button id="nextBtn">Next</button>
+    <button id="prevBtn">Previous</button>
+    <button id="firstBtn">First</button>
+    <button id="lastBtn">Last</button>
+
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+
+    <script>
+
+        $(document).ready(function() {
+
+            // Parent
+            $("#parentBtn").click(function() {
+                $("#banana").parent().css("background", "lightblue");
+            });
+
+            // Children
+            $("#childrenBtn").click(function() {
+                $("#parent").children().css("color", "red");
+            });
+
+            // Find
+            $("#findBtn").click(function() {
+                $("#parent").find("p").css("color", "blue");
+            });
+
+            // Siblings
+            $("#siblingsBtn").click(function() {
+                $("#banana").siblings().css("color", "green");
+            });
+
+            // Next
+            $("#nextBtn").click(function() {
+                $("#banana").next().css("color", "orange");
+            });
+
+            // Previous
+            $("#prevBtn").click(function() {
+                $("#banana").prev().css("color", "purple");
+            });
+
+            // First
+            $("#firstBtn").click(function() {
+                $("#parent p").first().css("color", "red");
+            });
+
+            // Last
+            $("#lastBtn").click(function() {
+                $("#parent p").last().css("color", "blue");
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>
