@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Dimensions</title>
+
+    <!-- jQuery Dimensions methods are used to get or set the width and height of HTML elements, including their content, padding, and border dimensions.
+    width()	        Get/set content width
+    height()	    Get/set content height
+    innerWidth()	Content + padding
+    innerHeight()	Content + padding
+    outerWidth()	Content + padding + border
+    outerHeight()	Content + padding + border -->
+
+
+    <style>
+        #box {
+            width: 200px;
+            height: 100px;
+            padding: 20px;
+            border: 5px solid black;
+            background-color: lightblue;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h2>jQuery Dimensions Example</h2>
+
+    <div id="box">
+        This is a box
+    </div>
+
+    <br>
+
+    <button id="widthBtn">Width</button>
+    <button id="heightBtn">Height</button>
+    <button id="innerBtn">Inner Width</button>
+    <button id="outerBtn">Outer Width</button>
+    <button id="changeBtn">Change Size</button>
+
+    <p id="result"></p>
+
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+
+    <script>
+
+        $(document).ready(function() {
+
+            // Get width
+            $("#widthBtn").click(function() {
+
+                let w = $("#box").width();
+
+                $("#result").text("Width: " + w + "px");
+
+            });
+
+            // Get height
+            $("#heightBtn").click(function() {
+
+                let h = $("#box").height();
+
+                $("#result").text("Height: " + h + "px");
+
+            });
+
+            // Get inner width
+            $("#innerBtn").click(function() {
+
+                let w = $("#box").innerWidth();
+
+                $("#result").text("Inner Width: " + w + "px");
+
+            });
+
+            // Get outer width
+            $("#outerBtn").click(function() {
+
+                let w = $("#box").outerWidth();
+
+                $("#result").text("Outer Width: " + w + "px");
+
+            });
+
+            // Change size
+            $("#changeBtn").click(function() {
+
+                $("#box").width(300);
+                $("#box").height(150);
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>
