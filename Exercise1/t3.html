@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Get Textarea Value</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <textarea id="myText" placeholder="Enter your text"></textarea>
+
+    <button id="btn">Get Text</button>
+
+    <p id="result"></p>
+
+    <script>
+
+        $("#btn").click(function() {
+
+            let text = $("#myText").val();
+
+            $("#result").text(text);
+
+        });
+
+    </script>
+
+</body>
+</html>
