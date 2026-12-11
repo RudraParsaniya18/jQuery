@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Find Title Attribute</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <p>This is <em title="First emphasized element">important</em> text.</p>
+
+    <p>This is <em title="Second emphasized element">another important</em> text.</p>
+
+    <button id="btn">Get Title</button>
+
+    <p id="result"></p>
+
+    <script>
+
+        $(document).ready(function() {
+
+            $("#btn").click(function() {
+
+                let title = $("em").first().attr("title");
+
+                $("#result").text("Title: " + title);
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>

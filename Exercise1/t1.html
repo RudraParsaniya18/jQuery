@@ -22,9 +22,7 @@
     </style>
 </head>
 <body>
-
     <h2>My Website</h2>
-
     <button id="topBtn">Go to Top ↑</button>
 
     <script>
@@ -32,24 +30,20 @@
         $(document).ready(function() {
 
             $(window).scroll(function() {
-
                 if ($(this).scrollTop() > 200) {
                     $("#topBtn").fadeIn();
                 } 
                 else {
                     $("#topBtn").fadeOut();
                 }
-
             });
 
             $("#topBtn").click(function() {
-
                 $("html, body").animate({
                     scrollTop: 0
                 }, 600);
-
             });
-
+            
         });
 
     </script>
