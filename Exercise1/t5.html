@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Insert Element After Paragraph</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        p {
+            margin: 8px;
+            font-size: 18px;
+        }
+
+        div {
+            color: blue;
+            background: lightyellow;
+            padding: 5px;
+            margin: 8px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <p>PHP</p>
+    <p>Java</p>
+    <p>Python</p>
+
+    <script>
+
+        $(document).ready(function() {
+
+            $("p").after("<div>This is a new DOM element</div>");
+
+        });
+
+    </script>
+
+</body>
+</html>
