@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Count Elements</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <body>
+        <div id="iddiv">
+            <span>This is a span</span>
+            <p>This is a Paragraph</p>
+            <button id="button1">Click to see the effect</button>
+        </div>
+    </body>
+
+    <button id="countBtn">Count Elements</button>
+
+    <p id="result"></p>
+
+    <script>
+        $(document).ready(function () {
+            $("#countBtn").click(function () {
+                let count = $("#iddiv").find("*").length;
+                $("#result").text("Total elements: " + count);
+            });
+        });
+    </script>
+
+</body>
+
+</html>

@@ -15,24 +15,13 @@
 
     <p>Welcome to jQuery learning</p>
 
-    <div>JavaScript is interesting</div>
-
-    <h4>We are learning web development</h4>
-
     <script>
-
         $(document).ready(function() {
-
             $("body *").each(function() {
-
                 let text = $(this).text();
-
                 let words = text.split(" ");
-
                 words[0] = "<b>" + words[0] + "</b>";
-
                 $(this).html(words.join(" "));
-
             });
 
         });
