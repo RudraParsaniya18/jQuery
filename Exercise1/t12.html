@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Change Background Color</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        div {
+            width: 20px;
+            height: 20px;
+            margin: 5px;
+            float: left;
+            border: 2px solid green;
+        }
+
+        .red {
+            background: red;
+        }
+    </style>
+</head>
+<body>
+
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+
+    <script>
+        $("div").eq(3).addClass("red");
+    </script>
+
+</body>
+</html>
