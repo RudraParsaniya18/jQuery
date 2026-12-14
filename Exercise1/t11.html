@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Remove Child Nodes</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <p>jQuery <b>Exercise</b></p>
+    <p>JavaScript Exercise</p>
+    <p>Learning JavaScript</p>
+
+    <button id="removeBtn">click to remove all child nodes of above paragraphs</button>
+
+    <script>
+        $("#removeBtn").click(function() {
+            $("p").empty();
+        });
+    </script>
+
+</body>
+</html>
